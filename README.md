@@ -53,6 +53,7 @@ This repository presents the results and product overview of a private, full‑s
 
 ## Screens & Demo
 - Full UI walkthrough: [PDF](./MultiDept%20AI%20Assistant%20.pdf)
+- Architecture diagram (legacy version, before Next.js frontend): [View Diagram](./architecture-diagram-legacy.png)
 - Suggested additions (optional): GIFs or screenshots in a `screens/` folder
 
 ## Notes
